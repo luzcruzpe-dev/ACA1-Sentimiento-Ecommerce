@@ -1,0 +1,65 @@
+{
+  "dataset": "Women's E-Commerce Clothing Reviews (Kaggle)",
+  "n_resenas_modelo": 19817,
+  "n_train": 15853,
+  "n_test": 3964,
+  "proporcion_positivas": 0.8804057122672453,
+  "mejor_modelo": "Regresión Logística",
+  "k_clusters": 14,
+  "metricas": {
+    "f1_macro_cv_mejor": 0.8744646052494516,
+    "f1_macro_test_mejor": 0.8872751942865732
+  },
+  "opciones": {
+    "Division Name": [
+      "General",
+      "General Petite",
+      "Initmates"
+    ],
+    "Department Name": [
+      "Bottoms",
+      "Dresses",
+      "Intimate",
+      "Jackets",
+      "Tops",
+      "Trend"
+    ],
+    "Class Name": [
+      "Blouses",
+      "Casual bottoms",
+      "Chemises",
+      "Dresses",
+      "Fine gauge",
+      "Intimates",
+      "Jackets",
+      "Jeans",
+      "Knits",
+      "Layering",
+      "Legwear",
+      "Lounge",
+      "Outerwear",
+      "Pants",
+      "Shorts",
+      "Skirts",
+      "Sleep",
+      "Sweaters",
+      "Swim",
+      "Trend"
+    ]
+  },
+  "valores_por_defecto": {
+    "Age": 41.0,
+    "n_palabras": 62.0,
+    "n_caracteres": 299.0,
+    "n_exclamaciones": 0.0,
+    "proporcion_mayusculas": 0.007518796992481203
+  },
+  "versiones": {
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "imbalanced-learn": "0.14.2"
+  }
+}
